@@ -56,10 +56,10 @@ PHP in Create WordPress Project is developed using [PHP Codesinffer](https://git
   - An [autoloader](https://github.com/TheWebSolver/create-wordpress-project/blob/master/autoload.php) already exists to the root directory and by default autoloads file inside `Includes` and `Assets` directory (that are **PSR-4 Compliant**).
   - The above mentioned [Asset](https://github.com/TheWebSolver/create-wordpress-project/blob/master/Assets/Asset.php) class is loaded using the autoloader (see [Bootstrap](https://github.com/TheWebSolver/create-wordpress-project/blob/master/Includes/Bootstrap.php) class private method `Bootstrap::setup()` where autoloader is used). Lets consider the Asset file as an example:
 
-    > - `Assets.php` file is inside `Assets` directory.
+    > - `Asset.php` file is inside `Assets` directory.
     > - namespace must be `TheWebSolver\Codegarage`.
-    > - classname must be `Assets` (same as filename without extention _.php_).
-    > - Autoload path will then be `Bootstrap::$root/Assets/Assets.php`.
+    > - classname must be `Asset` (same as filename without extension _**.php**_).
+    > - Autoload path will then be `{Bootstrap::$root}/Assets/Asset.php`.
 
 - `Type Hints` - Since, Create WordPress Project has a minimum requirement of **PHP 7.0**, [parameter type hints](http://php.net/manual/en/functions.arguments.php#functions.arguments.type-declaration) and [return type hints](http://php.net/manual/en/functions.returning-values.php#functions.returning-values.type-declaration) are used wherever possible. This is done for code clarity and error-proofing.
 
