@@ -1,4 +1,4 @@
-The [Autoloader API](https://github.com/TheWebSolver/create-wordpress-project/blob/master/autoload.php) not only autoloads **classes**, **interfaces**, and **traits**, but also has templating API to load template files.
+The [Autoloader API](https://github.com/TheWebSolver/create-wordpress-project/blob/master/autoload.php) not only [autoloads](https://github.com/TheWebSolver/create-wordpress-project/wiki#php) **classes**, **interfaces**, and **traits**, but also has templating API to load template files.
 
 This provides more flexibility to developers for locating template files irrespective of the project type, either **plugin** or **theme**.
 
