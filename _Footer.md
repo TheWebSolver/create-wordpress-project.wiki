@@ -1,4 +1,4 @@
-Create WordPress Project is developed using VS Code and its extension.
+Create WordPress Project is developed using VS Code and its extensions.
 
 ## VS Code Extensions
 
