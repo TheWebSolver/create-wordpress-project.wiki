@@ -77,7 +77,7 @@ Considering all of the above parameters, possible template part structures, and 
 - Project directory: `{$fallback_path}/{$slug}-{$name}.php`.
 - Project directory: `{$fallback_path}/template-parts/{$slug}.php`.
 
-The final located template part file goes through another filter with tag-name `tws_locate_template_part_{$project_rootpath}`. 3 parameters are passed to the filter callback function:
+The final located template part file goes through another filter with tag-name `tws_locate_template_part_{$project_dirname}`. 3 parameters are passed to the filter callback function:
 - `**$located_template_file** - The located template part file from above mentioned loading priority. This must be the return value after applying a filter.
 - `**$slug** - The same parameter passed to this method.
 - `**$name** - The same parameter passed to this method.
