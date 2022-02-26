@@ -18,9 +18,9 @@ This provides more flexibility to developers for locating template files irrespe
 
 It accepts three parameters.
 
-- **$template_name** - (Required) The template file name (eg. _content-main.php_).
-- **$template_path** - (Optional) The template file path where `$template_name` is located. If this is not given, then defaults to `Autoloader::default_path()`.
-- **$default_path** - (Optional) The fallback default path where `$template_name` is located. If this is not given, then defaults to `{$project_root_path}/templates/`.
+- _**$template_name**_ - (Required) The template file name (eg. _content-main.php_).
+- _**$template_path**_ - (Optional) The template file path where `$template_name` is located. If this is not given, then defaults to `Autoloader::default_path()`.
+- _**$default_path**_ - (Optional) The fallback default path where `$template_name` is located. If this is not given, then defaults to `{$project_root_path}/templates/`.
 
 Considering all of the above parameters, possible template structures, and their loading priority will be:
   - Child-theme directory: `{$path_to}/themes/child-theme/{$template_path}/{$template_name}`.
@@ -30,9 +30,9 @@ Considering all of the above parameters, possible template structures, and their
   - Project directory: `{$project_root_path}/templates/{$template_name}` (_considering **$project** is a plugin and template file could not be located in theme_).
 
 A filter with tag-name `tws_locate_template_file_{$project_dirname}` is applied to the located template file. 3 parameters are passed to the filter callback function:
-- **$template** - The located template file with its located path (if located at all). This must be the return value after applying a filter.
-- **$template_name** - The same parameter passed to this method.
-- **$template_path** - The same parameter passed to this method.
+- _**$template**_ - The located template file with its located path (if located at all). This must be the return value after applying a filter.
+- _**$template_name**_ - The same parameter passed to this method.
+- _**$template_path**_ - The same parameter passed to this method.
 
 ## Get Template
 
@@ -43,10 +43,10 @@ A filter with tag-name `tws_locate_template_file_{$project_dirname}` is applied 
 
 It accepts four parameters.
 
-- **$template_name** - (Required) The template file name (eg. _content-main.php_).
-- **$args** - (Optional) The template args. These will be extracted using the PHP [`extract()`](https://php.net/manual/en/function.extract.php) function and can be used inside the located template file.
-- **$template_path** - (Optional) Passed as argument to `Autoloader::locate()`.
-- **$default_path** - (Optional) Passed as argument to `Autoloader::locate()`.
+- _**$template_name**_ - (Required) The template file name (eg. _content-main.php_).
+- _**$args**_ - (Optional) The template args. These will be extracted using the PHP [`extract()`](https://php.net/manual/en/function.extract.php) function and can be used inside the located template file.
+- _**$template_path**_ - (Optional) Passed as argument to `Autoloader::locate()`.
+- _**$default_path**_ - (Optional) Passed as argument to `Autoloader::locate()`.
 
 At last, it will be included using the PHP [`include`](https://www.php.net/manual/en/function.include.php) expression.
 
@@ -58,16 +58,17 @@ At last, it will be included using the PHP [`include`](https://www.php.net/manua
 
 It accepts three parameters:
 
-- `$slug` - (Required) The slug name for the generic template.
-- `$name` - (Optional) The name of the specialized template.
-- `$args` - (Optional) The template args. These will be extracted using the PHP [`extract()`](https://php.net/manual/en/function.extract.php) function and can be used inside the located template part file.
+- _**$slug**_ - (Required) The slug name for the generic template.
+- _**$name**_ - (Optional) The name of the specialized template.
+- _**$args**_ - (Optional) The template args. These will be extracted using the PHP [`extract()`](https://php.net/manual/en/function.extract.php) function and can be used inside the located template part file.
 
 As a fallback path when the template part is not found inside the theme, it will be `{$project_rootpath}/template-parts`.
 
-- A filter with tag-name `tws_locate_template_path_{$project_dirname}` is applied to the fallback path. 3 parameters are passed to the filter callback function:
-- **$fallback_path** - The fallback path. This must be the return value after applying a filter.
-- **$template_path** - The template part path located inside theme, if any.
-- **$args** - The same parameter passed to this method.
+A filter with tag-name `tws_locate_template_path_{$project_dirname}` is applied to the fallback path. 3 parameters are passed to the filter callback function:
+
+- _**$fallback_path**_ - The fallback path. This must be the return value after applying a filter.
+- _**$template_path**_ - The template part path located inside the theme, if any.
+- _**$args**_ - The same parameter passed to this method.
 
 Considering all of the above parameters, possible template part structures, and their loading priority will be:
 - Child-theme directory: `{$path_to}/themes/child-theme/{Autoloader::default_path()}/{$slug}-{$name}.php`.
@@ -78,9 +79,9 @@ Considering all of the above parameters, possible template part structures, and 
 - Project directory: `{$fallback_path}/template-parts/{$slug}.php`.
 
 The final located template part file goes through another filter with tag-name `tws_locate_template_part_{$project_dirname}`. 3 parameters are passed to the filter callback function:
-- `**$located_template_file** - The located template part file from above mentioned loading priority. This must be the return value after applying a filter.
-- `**$slug** - The same parameter passed to this method.
-- `**$name** - The same parameter passed to this method.
+- _**$located_template_file**_ - The located template part file from above-mentioned loading priority. This must be the return value after applying a filter.
+- _**$slug**_ - The same parameter passed to this method.
+- _**$name**_ - The same parameter passed to this method.
 
 At last, it will be included using the PHP [`include`](https://www.php.net/manual/en/function.include.php) expression.
 
