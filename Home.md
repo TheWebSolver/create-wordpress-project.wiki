@@ -65,3 +65,9 @@ PHP in Create WordPress Project is developed using [PHP Codesinffer](https://git
 
 ### Translate
 - Create WordPress Project has built-in support for auto-generation of `.pot` file to make your project translation ready.
+
+## Contribute
+Developers are welcome to contribute and provide feedback. For now, you can start a [discussion 📣](https://github.com/TheWebSolver/create-wordpress-project/discussions) for any review, suggestion, or amendment.
+
+## Thank You
+Thank you for trying out this development rig. Cheers!!! 🍻
