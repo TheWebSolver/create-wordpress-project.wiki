@@ -1,0 +1,3 @@
+Stylesheets (CSS files) are processed using [PostCSS](https://postcss.org/) leveraging [PostCSS Present Environment](https://preset-env.cssdb.org/) to allow modern and future CSS markup and [Custom Properties aka Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties). During processing, CSS is passed through [Autoprefixer](https://autoprefixer.github.io/) to ensure backward compatibility with older browsers.
+
+Stylesheets are loaded on a component basis [within `<body>` link tag](https://jakearchibald.com/2016/link-in-body/). This [preload](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types/preload) feature is a modern feature that is not supported by WordPress (yet).
