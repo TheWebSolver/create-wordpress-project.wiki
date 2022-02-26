@@ -1,1 +1,1 @@
-[Code Editor | Extensions](https://github.com/TheWebSolver/create-wordpress-project/wiki#vs-code-extensions)
+[Code Editor | Extensions](#vs-code-extensions)
